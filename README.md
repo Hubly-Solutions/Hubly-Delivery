@@ -1,32 +1,32 @@
 <div align="center">
-
-# Hubly Delivery
-
-### Gestão integrada para restaurantes e operações de delivery
-
-Cardápio digital, pedidos e ferramentas de gestão reunidos para simplificar a rotina da operação.
-
-[Conheça o Hubly Delivery](https://hublydelivey.com.br)
-
+  <img src="media/hubly-logo.png" alt="Hubly" width="210" />
+  <h1>Hubly Delivery</h1>
+  <p><strong>Cardápio, pedidos e operação conectados em uma experiência feita para delivery.</strong></p>
+  <p><a href="https://hublydelivey.com.br">Conheça o produto</a></p>
 </div>
 
----
+![Ilustração conceitual do Hubly Delivery: cardápio digital e painel de operação](media/hero.svg)
 
-## Uma operação conectada
+<p align="center"><sub>Ilustração original para apresentação; os elementos de interface são demonstrativos.</sub></p>
 
-O Hubly Delivery reúne a experiência de compra do cliente e as ferramentas usadas pela equipe para acompanhar o negócio em um só produto.
+## Do primeiro clique à rotina da loja
 
-| Frente | O que reúne |
-| --- | --- |
-| **Vendas online** | Cardápio digital e checkout para receber pedidos. |
-| **Operação** | Gestão de pedidos e fluxo de atendimento da cozinha. |
-| **Gestão do negócio** | Recursos de catálogo, estoque, pagamentos e acompanhamento comercial. |
-| **Integrações** | Conexões com serviços de pagamento e ferramentas de análise. |
+O Hubly Delivery conecta a experiência de compra online ao trabalho diário do restaurante. A equipe organiza cardápio e pedidos, acompanha a preparação e mantém as principais rotinas do negócio reunidas no mesmo ambiente.
 
-## Feito para
+### Uma jornada, três frentes
 
-Restaurantes, cozinhas e negócios que recebem pedidos para entrega e querem organizar a jornada entre cardápio, venda e operação.
+- **Cardápio e checkout:** apresente produtos e receba pedidos pelo canal digital da loja.
+- **Pedidos e atendimento:** acompanhe o fluxo entre recebimento, preparação e saída para entrega ou retirada.
+- **Gestão da operação:** reúna catálogo, estoque, pagamentos e indicadores para cuidar da rotina do negócio.
+
+## Para quem é
+
+Restaurantes, cafeterias, cozinhas de entrega e negócios locais que querem oferecer um canal digital próprio e organizar melhor a operação dos pedidos.
+
+## Acesse
+
+[**Visite hublydelivey.com.br →**](https://hublydelivey.com.br)
 
 ## Sobre este repositório
 
-Este repositório é a página pública de apresentação do Hubly Delivery. O código-fonte e os materiais internos do produto são mantidos em um repositório privado.
+Este é o espaço público de apresentação do Hubly Delivery. Ele contém apenas este README e materiais visuais de marca/apresentação. O código-fonte e os materiais internos continuam no repositório privado do projeto.
